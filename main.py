@@ -2,7 +2,7 @@ def parser(data):
     operacion = ["+", "-", "*", "/"]
     for i in operacion:
         if i in data:
-            a , b=data.split(i, 1)
+            a , b = data.split(i, 1)
             return a.strip(), b.strip(), i 
 
 def Suma(a, b):
@@ -44,5 +44,5 @@ def main():
         except ZeroDivisionError:
             print("Error: indefinido")
 
-
-main()
+if __name__ == "__main__":
+    main()
